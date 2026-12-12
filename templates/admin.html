@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SAJID GLORY — Admin Panel</title>
+<title>SALIM — Admin Panel</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
@@ -283,6 +283,71 @@ button.adm-sm.danger{background:rgba(248,113,113,.1)!important;border-color:rgba
   *{transition-duration:.1s!important}
 }
 </style>
+<style id="salim-premium-theme">
+
+/* SALIM PREMIUM DESIGN SYSTEM */
+:root{--bg:#08090d!important;--card:#12141b!important;--line:rgba(255,255,255,.09)!important;--line2:rgba(214,177,92,.25)!important;--gold:#d6b15c!important;--gold2:#f4d98b!important;--text:#f5f3ed!important;--dim:#a6a39a!important;--muted:#77766f!important;--green:#48d6a0!important;--red:#ff667d!important;--violet:#a78bfa!important}
+html{scroll-behavior:smooth} body{background-color:#08090d!important;color:#f5f3ed!important;font-family:Inter,system-ui,sans-serif!important}
+body:before{background:radial-gradient(ellipse at 12% 0%,rgba(214,177,92,.13),transparent 38%),radial-gradient(ellipse at 88% 18%,rgba(121,94,180,.10),transparent 34%)!important}
+.topbar,.top,.header,.navbar{background:rgba(10,11,16,.88)!important;border-color:rgba(214,177,92,.18)!important;backdrop-filter:blur(22px)!important}
+.tb-logo,.logo-box,.lg-ic,.logo-icon{background:linear-gradient(135deg,#f4d98b,#a77b2f)!important;color:#15120b!important;box-shadow:0 8px 28px rgba(214,177,92,.22)!important;border:1px solid rgba(255,230,165,.38)!important}
+.tb-brand,.brand-name,.brand h1{letter-spacing:1.5px!important}
+.card,.panel,.section,.stat-card,.metric-card,.login-card,.auth-card,.modal-content,.guild-card,.bot-card,.team-card,.user-card,.table-wrap,.box,.widget{background:linear-gradient(155deg,rgba(25,27,35,.97),rgba(14,15,21,.98))!important;border:1px solid rgba(214,177,92,.14)!important;border-radius:18px!important;box-shadow:0 14px 40px rgba(0,0,0,.24)!important}
+button,.btn,.tab,.action-btn{border-radius:11px!important;transition:transform .18s ease,border-color .18s ease,filter .18s ease!important}
+button:hover,.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.btn-primary,.primary,.submit-btn,.active,.tab.active{background:linear-gradient(135deg,#f0d58b,#b88a3d)!important;color:#17130a!important;border:1px solid rgba(255,232,172,.45)!important;font-weight:800!important}
+input,select,textarea{background:#0b0d13!important;color:#f5f3ed!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:11px!important;min-height:42px}input:focus,select:focus,textarea:focus{outline:none!important;border-color:#d6b15c!important;box-shadow:0 0 0 3px rgba(214,177,92,.12)!important}
+a{color:#e4c779} table{border-collapse:separate!important;border-spacing:0 6px!important} th{color:#d6b15c!important} td{border-color:rgba(255,255,255,.06)!important}
+.badge,.pill,.status{border-radius:999px!important}
+hr{border-color:rgba(255,255,255,.08)!important}
+/* keep long live dashboards naturally scrollable on phones */
+html,body{height:auto!important;min-height:100%!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:auto!important;-webkit-overflow-scrolling:touch!important}
+@media(max-width:700px){body{padding-bottom:calc(24px + env(safe-area-inset-bottom))!important}.shell,.wrap{padding-left:13px!important;padding-right:13px!important}.card,.panel,.section,.stat-card,.guild-card,.bot-card{border-radius:15px!important}.topbar{position:sticky!important;top:0!important}.table-wrap{max-width:100%;overflow-x:auto!important}}
+
+</style>
+
+<style id="salim-premium-refresh">
+
+/* SALIM PREMIUM REFRESH — Admin */
+:root{--bg:#090b10;--panel:#111722;--panel2:#151e2b;--line:rgba(192,211,239,.12);--gold:#e7c77b;--gold2:#f6e6b7;--ink:#f5f7fb;--muted:#9aa8bb;--green:#5bd6a0;--red:#ff737d}
+html{scroll-behavior:smooth}body{background:radial-gradient(ellipse at 8% -5%,rgba(231,199,123,.13),transparent 34%),radial-gradient(ellipse at 95% 12%,rgba(91,133,190,.12),transparent 30%),linear-gradient(145deg,#080a0f,#0d121b 55%,#090c12)!important;color:var(--ink)}
+#admin-content .shell{max-width:1500px}
+.topbar,.admin-intro,.admin-nav,.adm-bulk-bar,.stat-box,.card,.stat-strip,.admin-card,.row,.info,.modal,.adm-pop-card{border-color:var(--line)!important}
+.topbar,.admin-intro,.stat-box,.card,.row,.modal,.adm-pop-card{background:linear-gradient(145deg,rgba(22,30,43,.96),rgba(13,19,29,.96))!important;box-shadow:0 16px 45px rgba(0,0,0,.22)}
+.topbar{border-radius:20px!important;padding:16px 20px!important;backdrop-filter:blur(18px)}
+.tb-name,.intro-title,.card-title,.user-name{letter-spacing:-.025em}
+.intro-title{font-size:clamp(25px,3vw,36px)!important}
+.admin-nav{position:sticky;top:8px;z-index:20;backdrop-filter:blur(18px);border-radius:16px!important;background:rgba(13,19,29,.9)!important;padding:8px!important;box-shadow:0 10px 30px rgba(0,0,0,.22)}
+.admin-nav a{border-radius:11px!important;transition:all .2s ease}
+.admin-nav a.active,.admin-nav a:hover{background:rgba(231,199,123,.12)!important;color:var(--gold2)!important;box-shadow:inset 0 0 0 1px rgba(231,199,123,.2)!important}
+.adm-bulk-bar{padding:12px!important;border-radius:16px!important;background:rgba(17,23,34,.8)!important;gap:9px!important}
+.btn,.adm-chip-btn{border-radius:12px!important;transition:transform .18s ease,filter .18s ease,box-shadow .18s ease!important}
+.btn:hover,.adm-chip-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn-gold,.lg-btn,.adm-chip-btn.gold{background:linear-gradient(135deg,#f4dfaa,#d5b66a)!important;color:#17140c!important;border:1px solid rgba(255,235,180,.5)!important}
+.stat-box{border-radius:17px!important;min-height:116px}
+.card{border-radius:19px!important;padding:20px!important}
+.card-head{border-color:var(--line)!important}
+.admin-search,.lg-field input,.field input,.field textarea,.admin-card input,.admin-card select{border-radius:11px!important;background:#0b111a!important;border-color:var(--line)!important;color:var(--ink)!important}
+.row{border-radius:13px!important}
+.info{border-radius:13px!important}
+input,select,textarea,button{font:inherit}
+:focus-visible{outline:2px solid var(--gold)!important;outline-offset:3px}
+@media(max-width:720px){.admin-nav{position:relative;top:auto;overflow-x:auto;flex-wrap:nowrap}.admin-nav a{white-space:nowrap}.adm-bulk-bar{display:grid;grid-template-columns:1fr 1fr}.card{padding:15px!important}}
+
+
+.master-lock-card{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:18px 0;padding:22px;border:1px solid rgba(231,199,123,.28);border-radius:20px;background:linear-gradient(120deg,rgba(68,52,25,.25),rgba(17,25,37,.96) 55%);box-shadow:0 18px 46px rgba(0,0,0,.24)}
+.master-lock-kicker{font-size:10px;font-weight:900;letter-spacing:1.8px;color:var(--gold);text-transform:uppercase}.master-lock-card h2{margin:8px 0 5px;font-size:23px;color:var(--ink)}.master-lock-copy p{margin:0;max-width:690px;color:var(--muted);font-size:12px;line-height:1.65}
+.master-lock-status{display:inline-flex;align-items:center;gap:9px;margin-top:13px;padding:8px 12px;border-radius:99px;background:rgba(91,214,160,.09);color:#9aefc6;font-size:11px;font-weight:900}
+.master-lock-status.is-locked{background:rgba(255,115,125,.1);color:#ff9ca3}.master-lock-dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px currentColor}.is-locked .master-lock-dot{background:var(--red)}
+.master-lock-actions{display:flex;flex-wrap:wrap;gap:9px;min-width:220px}.master-lock-actions .btn{min-height:43px}.master-lock-actions button:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.5)}
+.master-lock-note{flex-basis:100%;margin-top:-8px;color:#aebbd0;font-size:10px;line-height:1.5}
+@media(max-width:760px){.master-lock-card{display:block;padding:17px}.master-lock-actions{margin-top:15px;min-width:0}.master-lock-actions .btn{flex:1}}
+
+/* Clean responsive admin layout */
+.admin-intro{align-items:center}.intro-title{letter-spacing:-.5px}.stat-box,.card,.master-lock-card{border-radius:16px!important}.adm-bulk-bar{gap:8px}.adm-chip-btn,.adm-sm{transition:background .16s ease,border-color .16s ease,transform .16s ease}.adm-chip-btn:hover,.adm-sm:hover{transform:translateY(-1px)}
+#global-controls .info{margin:0;padding:10px 12px;border-radius:10px}.field select{width:100%;min-height:42px;padding:9px 11px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);color:#f4f1e8}
+@media(max-width:720px){.stat-strip{grid-template-columns:repeat(2,minmax(0,1fr))!important}.eng-grid{grid-template-columns:1fr!important}.adm-bulk-bar{grid-template-columns:1fr 1fr}.admin-tools{grid-template-columns:1fr}.admin-tools>.btn{width:100%}.row{align-items:flex-start}}
+</style>
 </head>
 <body>
 
@@ -309,12 +374,55 @@ button.adm-sm.danger{background:rgba(248,113,113,.1)!important;border-color:rgba
     <div class="topbar">
         <div class="tb-left">
             <div class="tb-ic"><img src="../assets/guild-emblem.png?v=2" alt=""></div>
-            <div><div class="tb-name">ADMIN PANEL</div><div class="tb-sub">SAJID GLORY • Master Control</div></div>
+            <div><div class="tb-name">ADMIN PANEL</div><div class="tb-sub">SALIM • Master Control</div></div>
         </div>
         <button class="btn btn-danger" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Exit</button>
     </div>
 
-    <div class="admin-intro"><div><div class="intro-kicker">SAJID GLORY · ADMINISTRATION</div><div class="intro-title">Welcome to your control room</div><div class="intro-copy">Manage users, credits, notices, and launches from one place.</div></div><div class="admin-tools"><input id="admin-search" class="admin-search" type="search" placeholder="Search users, coupons, history…" aria-label="Search admin records"><button class="btn btn-gold" id="refresh-admin" type="button" onclick="manualRefreshAdmin()"><i class="fa-solid fa-rotate"></i> Refresh data</button></div></div>
+    
+    <!-- Global Master OFF Lock -->
+    <section class="master-lock-card" id="master-lock-card" aria-labelledby="master-lock-title">
+      <div class="master-lock-copy">
+        <div class="master-lock-kicker"><i class="fa-solid fa-shield-halved"></i> GLOBAL WORKER CONTROL</div>
+        <h2 id="master-lock-title">Master OFF Lock</h2>
+        <p id="master-lock-description">When enabled, the server must reject every new launch, resume and restart request. Only Super Admin can release this lock.</p>
+        <div class="master-lock-status" id="master-lock-status" role="status" aria-live="polite"><span class="master-lock-dot"></span><span>Checking server lock status…</span></div>
+      </div>
+      <div class="master-lock-actions">
+        <button class="btn btn-danger" id="master-lock-off" type="button" onclick="setMasterLock(true)"><i class="fa-solid fa-power-off"></i> MASTER OFF</button>
+        <button class="btn btn-gold" id="master-lock-on" type="button" onclick="setMasterLock(false)" disabled><i class="fa-solid fa-unlock"></i> Release Lock (Super Admin)</button>
+      </div>
+      <div class="master-lock-note" id="master-lock-note">Server-side global lock: all launch, create, run, resume and restart routes are checked by the backend.</div>
+    </section>
+
+    <div class="grid" style="margin:14px 0">
+      <section class="card" id="global-controls">
+        <div class="card-head"><div class="card-ic"><i class="fa-solid fa-sliders"></i></div><div class="card-title">Platform Controls</div></div>
+        <div class="card-body" style="display:grid;gap:10px">
+          <label class="info" style="display:flex;align-items:center;gap:10px"><input id="ctl-registration" type="checkbox" style="width:18px;height:18px"> Public Sign Up</label>
+          <label class="info" style="display:flex;align-items:center;gap:10px"><input id="ctl-create" type="checkbox" checked style="width:18px;height:18px"> Allow Bot / Script Creation</label>
+          <label class="info" style="display:flex;align-items:center;gap:10px"><input id="ctl-launch" type="checkbox" checked style="width:18px;height:18px"> Allow New Launches</label>
+          <label class="info" style="display:flex;align-items:center;gap:10px"><input id="ctl-run" type="checkbox" checked style="width:18px;height:18px"> Allow Run / Resume / Restart</label>
+          <button class="btn btn-gold" type="button" onclick="savePlatformControls()"><i class="fa-solid fa-check"></i> Save Platform Controls</button>
+          <div class="msg" id="ctl-msg"></div>
+        </div>
+      </section>
+      <section class="card" id="admin-launch">
+        <div class="card-head"><div class="card-ic"><i class="fa-solid fa-rocket"></i></div><div class="card-title">Admin Launch Console</div></div>
+        <div class="card-body">
+          <div class="info"><i class="fa-solid fa-circle-info"></i><div>Owner/Admin can launch from here without deducting user credits. Launch is still subject to global system locks and server capacity.</div></div>
+          <div class="field"><label>Clan / Guild ID</label><input id="adm-launch-clan" type="text" placeholder="Enter clan ID"></div>
+          <div class="eng-grid">
+            <div class="field"><label>Region</label><select id="adm-launch-region"><option>BD</option><option>IND</option><option>BR</option><option>US</option><option>ME</option><option>SG</option></select></div>
+            <div class="field"><label>Bot Count (1–100)</label><input id="adm-launch-count" type="number" min="1" max="100" value="4"></div>
+          </div>
+          <button class="btn btn-gold" type="button" style="width:100%;justify-content:center" onclick="adminLaunch()"><i class="fa-solid fa-play"></i> Launch as Admin</button>
+          <div class="msg" id="adm-launch-msg"></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="admin-intro"><div><div class="intro-kicker">SALIM · ADMINISTRATION</div><div class="intro-title">Welcome to your control room</div><div class="intro-copy">Manage users, roles, balances, live bots, and system availability from one place.</div></div><div class="admin-tools"><input id="admin-search" class="admin-search" type="search" placeholder="Search users, coupons, history…" aria-label="Search admin records"><button class="btn btn-gold" id="refresh-admin" type="button" onclick="manualRefreshAdmin()"><i class="fa-solid fa-rotate"></i> Refresh data</button></div></div>
 
     <nav class="admin-nav" aria-label="Admin sections"><a class="active" href="#overview"><i class="fa-solid fa-chart-pie"></i>Overview</a><a href="#squads"><i class="fa-solid fa-server"></i>Live Squads</a><a href="#logs"><i class="fa-solid fa-terminal"></i>Live Logs</a><a href="#tools"><i class="fa-solid fa-wand-magic-sparkles"></i>Quick tools</a><a href="#engine"><i class="fa-solid fa-sliders"></i>Engine</a><a href="#coupons"><i class="fa-solid fa-ticket"></i>Coupons</a><a href="#users"><i class="fa-solid fa-users"></i>Users</a><a href="#history"><i class="fa-solid fa-clock-rotate-left"></i>History</a></nav>
 
@@ -430,15 +538,22 @@ button.adm-sm.danger{background:rgba(248,113,113,.1)!important;border-color:rgba
     <div class="card section-card" id="users">
         <div class="card-head" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
             <div style="display:flex;align-items:center;gap:10px"><div class="card-ic"><i class="fa-solid fa-users"></i></div><div class="card-title">All Users</div></div>
-            <button class="adm-chip-btn gold" type="button" onclick="toggleCreateUserBox()"><i class="fa-solid fa-user-plus"></i>New User</button>
+            <div class="adm-acts"><button class="adm-chip-btn gold" type="button" onclick="toggleCreateUserBox()"><i class="fa-solid fa-user-plus"></i>New User</button><button class="adm-chip-btn" id="create-admin-toggle" type="button" style="display:none" onclick="toggleCreateAdminBox()"><i class="fa-solid fa-user-shield"></i>New Admin</button></div>
         </div>
         <div id="create-user-box" style="display:none;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02)">
             <div class="eng-grid" style="grid-template-columns:1fr 1fr 110px auto;align-items:end">
                 <div class="field" style="margin:0"><label>Username</label><input id="nu-name" type="text" placeholder="username"></div>
-                <div class="field" style="margin:0"><label>Password (≥4)</label><input id="nu-pw" type="text" placeholder="password"></div>
+                <div class="field" style="margin:0"><label>Password (≥4)</label><input id="nu-pw" type="password" placeholder="password"></div>
                 <div class="field" style="margin:0"><label>Credits</label><input id="nu-cr" type="number" min="0" value="4"></div>
                 <button class="btn btn-gold" type="button" onclick="admCreateUser()" style="height:42px"><i class="fa-solid fa-check"></i> Create</button>
             </div>
+        </div>
+        <div id="create-admin-box" style="display:none;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(226,192,109,.035)">
+          <div class="eng-grid" style="grid-template-columns:1fr 1fr auto;align-items:end">
+            <div class="field" style="margin:0"><label>Admin Username</label><input id="na-name" type="text" placeholder="adminname"></div>
+            <div class="field" style="margin:0"><label>Password (≥4)</label><input id="na-pw" type="password" placeholder="Set password"></div>
+            <button class="btn btn-gold" type="button" onclick="admCreateAdmin()" style="height:42px"><i class="fa-solid fa-user-shield"></i> Create Admin</button>
+          </div>
         </div>
         <div class="scroll" id="users-box"><div class="empty"><i class="fa-solid fa-users"></i>Loading...</div></div>
     </div>
@@ -490,7 +605,7 @@ async function submitPw(e){
     try{
         const r = await fetch("/api/admin/login", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({password: pw})});
         const d = await r.json();
-        if(d.ok){ showAdminContent(); }
+        if(d.ok){ _adminRole = d.is_owner ? "owner" : "admin"; showAdminContent(); }
         else { err.innerText = d.error || "Wrong password"; }
     }catch(ex){ err.innerText = "Network error"; }
     finally{loginButton.disabled = false;loginButton.innerHTML = '<i class="fa-solid fa-unlock"></i> Unlock Admin';}
@@ -500,8 +615,11 @@ let _admTouchUntil = 0;
 window.addEventListener("touchmove", ()=>{ _admTouchUntil = Date.now() + 900; }, {passive:true});
 window.addEventListener("scroll", ()=>{ if(window.innerWidth <= 768) _admTouchUntil = Date.now() + 700; }, {passive:true});
 
+let _adminRole = "admin";
 function showAdminContent(){
     document.getElementById("login-screen").style.display = "none";
+    const ownerToggle = document.getElementById("create-admin-toggle");
+    if(ownerToggle) ownerToggle.style.display = _adminRole === "owner" ? "inline-flex" : "none";
     document.getElementById("admin-content").style.display = "block";
     refreshAll();
     setInterval(()=>{
@@ -512,14 +630,14 @@ function showAdminContent(){
 }
 
 async function refreshAll(){
-    loadStats(); loadSquads(); loadLogs(); loadEngineSettings(); loadCoupons(); loadUsers(); loadNotices(); loadHistory();
+    loadStats(); loadSquads(); loadLogs(); loadEngineSettings(); loadCoupons(); loadUsers(); loadNotices(); loadHistory(); loadPlatformControls();
 }
 
 async function checkSession(){
     try{
         const r = await fetch("/api/auth/me");
         const d = await r.json();
-        if(d.ok && d.is_admin) showAdminContent();
+        if(d.ok && d.is_admin){ _adminRole = d.is_owner ? "owner" : "admin"; showAdminContent(); }
     }catch(e){}
 }
 
@@ -869,18 +987,47 @@ async function loadUsers(){
         const d = await r.json();
         const box = document.getElementById("users-box");
         if(!d.ok || !d.users || !d.users.length){ box.innerHTML = '<div class="empty"><i class="fa-solid fa-users"></i>No users yet</div>'; return; }
-        box.innerHTML = d.users.map(u => `
-            <div class="row" style="flex-wrap:wrap;gap:10px">
-                <div style="flex:1;min-width:150px"><div class="user-name">${esc(u.username)} <span style="color:#ecd084;font-family:JetBrains Mono,monospace;font-size:12px">(${u.credits} cr)</span></div>
-                    <div class="user-meta">${(u.guilds||[]).length} squads launched</div></div>
-                <div class="adm-acts">
-                    <button class="adm-sm gold" type="button" onclick="admQuickCredit('${esc(u.username)}',10)">+10</button>
-                    <button class="adm-sm" type="button" onclick="admQuickCredit('${esc(u.username)}',-10)">-10</button>
-                    <button class="adm-sm" type="button" onclick="admResetPw('${esc(u.username)}')"><i class="fa-solid fa-key"></i>PW</button>
-                    <button class="adm-sm danger" type="button" onclick="admDeleteUser('${esc(u.username)}')"><i class="fa-solid fa-trash"></i></button>
+        box.innerHTML = d.users.map(u => {
+            const role = u.is_owner ? "OWNER" : (u.is_admin ? "ADMIN" : "USER");
+            const state = u.active === false ? "DISABLED" : "ACTIVE";
+            const privileged = u.is_owner || (u.is_admin && _adminRole !== "owner");
+            return `<div class="row" style="flex-wrap:wrap;gap:10px">
+                <div style="flex:1;min-width:180px">
+                  <div class="user-name">${esc(u.username)} <span style="color:#ecd084;font-family:JetBrains Mono,monospace;font-size:11px">(${Number(u.credits||0).toLocaleString()} cr)</span></div>
+                  <div class="user-meta"><b>${role}</b> · ${state} · ${u.total_squads||0} squads · ${u.total_bots||0} bots created · ${u.running_bots||0} running · ${u.live_squads||0} live squads</div>
                 </div>
-            </div>`).join("");
+                <div class="adm-acts">
+                    ${!u.is_admin && !u.is_owner ? `<button class="adm-sm gold" type="button" onclick="admQuickCredit('${esc(u.username)}',10)">+10</button><button class="adm-sm" type="button" onclick="admQuickCredit('${esc(u.username)}',-10)">-10</button>` : ``}
+                    ${!privileged ? `<button class="adm-sm" type="button" onclick="admResetPw('${esc(u.username)}')"><i class="fa-solid fa-key"></i>PW</button><button class="adm-sm ${u.active===false?'gold':'danger'}" type="button" onclick="admSetActive('${esc(u.username)}',${u.active===false?'true':'false'})">${u.active===false?'Enable':'Disable'}</button><button class="adm-sm danger" type="button" onclick="admDeleteUser('${esc(u.username)}')"><i class="fa-solid fa-trash"></i></button>` : ``}
+                    ${_adminRole==='owner' && u.is_admin && !u.is_owner ? `<button class="adm-sm" type="button" onclick="admSetRole('${esc(u.username)}',false)">Demote</button>` : ``}
+                    ${_adminRole==='owner' && !u.is_admin && !u.is_owner ? `<button class="adm-sm gold" type="button" onclick="admSetRole('${esc(u.username)}',true)">Make Admin</button>` : ``}
+                </div>
+            </div>`;
+        }).join("");
     }catch(e){}
+}
+
+async function admCreateAdmin(){
+    if(_adminRole !== "owner"){ toast("Only Owner can create Admins","error"); return; }
+    const username=(document.getElementById("na-name")?.value||"").trim().toLowerCase();
+    const password=(document.getElementById("na-pw")?.value||"").trim();
+    if(username.length<3||password.length<4){toast("Username min 3 and password min 4 characters","error");return;}
+    try{
+      const r=await fetch("/api/admin/user/action",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({username,action:"create_admin",password})});
+      const d=await r.json();
+      toast(d.ok?`Admin @${username} created`:d.error||"Failed",d.ok?"success":"error");
+      if(d.ok){document.getElementById("na-name").value="";document.getElementById("na-pw").value="";toggleCreateAdminBox();loadUsers();}
+    }catch(e){toast("Network error","error");}
+}
+function toggleCreateAdminBox(){const el=document.getElementById("create-admin-box");if(el)el.style.display=el.style.display==="none"?"block":"none";}
+async function admSetActive(username,active){
+  if(!(await adminConfirm(active?"Enable User":"Disable User",`${active?"Enable":"Disable"} @${username}?`)))return;
+  try{const r=await fetch("/api/admin/user/action",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({username,action:"set_active",active})});const d=await r.json();toast(d.ok?`${username} ${active?"enabled":"disabled"}`:d.error||"Failed",d.ok?"success":"error");loadUsers();}catch(e){toast("Network error","error");}
+}
+async function admSetRole(username,is_admin){
+  if(_adminRole!=="owner")return;
+  if(!(await adminConfirm(is_admin?"Promote to Admin":"Demote Admin",`${is_admin?"Promote":"Demote"} @${username}?`)))return;
+  try{const r=await fetch("/api/admin/user/action",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({username,action:"set_role",is_admin})});const d=await r.json();toast(d.ok?"Role updated":d.error||"Failed",d.ok?"success":"error");loadUsers();}catch(e){toast("Network error","error");}
 }
 
 async function loadHistory(){
@@ -926,11 +1073,114 @@ async function logout(){
     location.href = "/admin-panel";
 }
 
+
+async function loadPlatformControls(){
+  try{
+    const r=await fetch("/api/admin/controls");const d=await r.json();if(!d.ok)return;
+    const c=d.controls||{};
+    document.getElementById("ctl-registration").checked=!!c.registration_enabled;
+    document.getElementById("ctl-create").checked=c.create_enabled!==false;
+    document.getElementById("ctl-launch").checked=c.launch_enabled!==false;
+    document.getElementById("ctl-run").checked=c.run_enabled!==false;
+  }catch(e){}
+}
+async function savePlatformControls(){
+  const payload={registration_enabled:document.getElementById("ctl-registration").checked,create_enabled:document.getElementById("ctl-create").checked,launch_enabled:document.getElementById("ctl-launch").checked,run_enabled:document.getElementById("ctl-run").checked};
+  try{const r=await fetch("/api/admin/controls",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});const d=await r.json();document.getElementById("ctl-msg").textContent=d.ok?"Platform controls saved.":(d.error||"Save failed");toast(d.ok?"Platform controls saved":d.error||"Save failed",d.ok?"success":"error");}catch(e){toast("Network error","error");}
+}
+async function adminLaunch(){
+  const clan_id=document.getElementById("adm-launch-clan").value.trim();
+  const count=parseInt(document.getElementById("adm-launch-count").value,10)||0;
+  const region=document.getElementById("adm-launch-region").value;
+  if(!clan_id||count<1||count>100){toast("Enter Clan ID and a count from 1 to 100","error");return;}
+  try{const r=await fetch("/api/admin/launch",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({clan_id,count,region})});const d=await r.json();toast(d.ok?`Admin launch started: ${count} bots`:d.error||"Launch failed",d.ok?"success":"error");if(d.ok)refreshAll();}catch(e){toast("Network error","error");}
+}
+
+/* Global Master OFF Lock UI. Authorization must be enforced by the server. */
+let _masterLockState = { locked: false, is_super_admin: false, supported: false };
+function renderMasterLock(){
+    const status=document.getElementById("master-lock-status");
+    const off=document.getElementById("master-lock-off");
+    const on=document.getElementById("master-lock-on");
+    const note=document.getElementById("master-lock-note");
+    if(!status||!off||!on)return;
+    const locked=!!_masterLockState.locked;
+    status.className="master-lock-status "+(locked?"is-locked":"is-open");
+    status.innerHTML='<span class="master-lock-dot"></span><span>'+(locked?'MASTER OFF — all launches must be blocked':'MASTER ON — launch controls available')+'</span>';
+    off.disabled=locked;
+    on.disabled=!locked||!_masterLockState.is_super_admin;
+    note.textContent=_masterLockState.supported
+      ? (locked?'Global lock is active. Only Super Admin can release it.':'Server lock API connected. State is controlled by the server.')
+      : 'Backend API not connected yet. This screen alone cannot stop workers or secure launch routes.';
+}
+async function loadMasterLock(){
+    try{
+      const r=await fetch('/api/admin/master-lock',{credentials:'same-origin',cache:'no-store'});
+      const d=await r.json();
+      if(!r.ok||!d.ok)throw new Error(d.error||'Master lock API unavailable');
+      _masterLockState={locked:!!d.locked,is_super_admin:!!d.is_super_admin,supported:true};
+    }catch(e){
+      _masterLockState={locked:false,is_super_admin:false,supported:false};
+    }
+    renderMasterLock();
+}
+async function setMasterLock(locked){
+    const button=document.getElementById(locked?'master-lock-off':'master-lock-on');
+    if(!button||button.disabled)return;
+    if(!confirm(locked?'MASTER OFF করলে সব bot/worker থামবে এবং নতুন launch বন্ধ হবে। চালু করবেন?':'শুধু Super Admin এই lock খুলতে পারবেন। নিশ্চিত?'))return;
+    button.disabled=true;
+    try{
+      const r=await fetch('/api/admin/master-lock',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({locked})});
+      const d=await r.json();
+      if(!r.ok||!d.ok)throw new Error(d.error||'Request rejected');
+      await loadMasterLock();
+      toast(locked?'Master OFF lock enabled':'Master lock released','success');
+    }catch(e){
+      toast(e.message||'Master lock update failed','error');
+      await loadMasterLock();
+    }finally{renderMasterLock();}
+}
+
 checkSession();
+loadMasterLock();
 document.getElementById("pw-toggle").addEventListener("click",()=>{
     const password=document.getElementById("pw"),button=document.getElementById("pw-toggle"),visible=password.type==="password";
     password.type=visible?"text":"password";button.setAttribute("aria-pressed",String(visible));button.setAttribute("aria-label",visible?"Hide password":"Show password");button.innerHTML=visible?'<i class="fa-solid fa-eye-slash"></i>':'<i class="fa-solid fa-eye"></i>';
 });
 </script>
+
+<style>
+.salim-brand-footer{margin:28px 0 12px;padding:16px 18px;border:1px solid rgba(132,111,255,.28);border-radius:18px;background:linear-gradient(135deg,rgba(124,92,255,.12),rgba(22,190,170,.08));color:inherit;font:600 12px/1.7 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.salim-brand-footer strong{letter-spacing:1.8px;color:#a99aff}.salim-brand-footer a{color:inherit;text-decoration:none;opacity:.92}.salim-brand-footer a:hover{opacity:1;text-decoration:underline}
+</style>
+<div class="salim-brand-footer"><span><strong>SALIM</strong> · Official Control Panel</span><span>TikTok: <a href="https://www.tiktok.com/@salimbaby00" target="_blank" rel="noopener">@salimbaby00</a></span><span>WhatsApp: <a href="https://wa.me/8801987408980" target="_blank" rel="noopener">01987408980</a></span></div>
+
+
+<section id="salimMasterCard" style="margin:18px 0;padding:18px;border:1px solid rgba(139,115,255,.35);border-radius:18px;background:linear-gradient(135deg,rgba(110,82,255,.15),rgba(0,190,170,.08));font-family:Inter,system-ui,sans-serif">
+ <div style="display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+  <div><div style="font-weight:900;letter-spacing:1.5px">SALIM MASTER CONTROL</div><div id="salimMasterStatus" style="font-size:12px;opacity:.75;margin-top:5px">Checking system lock…</div></div>
+  <button id="salimMasterToggle" type="button" style="border:0;border-radius:12px;padding:12px 18px;font-weight:900;color:white;background:linear-gradient(120deg,#6c4dff,#a34dff);cursor:pointer">Loading…</button>
+ </div>
+ <div style="font-size:11px;opacity:.65;margin-top:10px">MASTER OFF stops active workers and blocks new launches. Only the SALIM owner account can turn it ON again.</div>
+</section>
+<script>
+(()=>{const b=document.getElementById('salimMasterToggle'),s=document.getElementById('salimMasterStatus');if(!b||!s)return;let off=false;
+async function load(){try{const r=await fetch('/api/admin/master');const d=await r.json();if(!r.ok)throw Error(d.error||'Access denied');off=!!d.master_off;s.textContent=off?'MASTER OFF · launches locked':'MASTER ON · system available';b.textContent=off?'TURN MASTER ON':'TURN MASTER OFF';b.style.background=off?'linear-gradient(120deg,#159b75,#087e69)':'linear-gradient(120deg,#c43c58,#8c284b)'}catch(e){s.textContent=e.message;b.textContent='Unavailable'}}
+b.addEventListener('click',async()=>{b.disabled=true;try{const r=await fetch('/api/admin/master',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({master_off:!off})});const d=await r.json();if(!r.ok)throw Error(d.error||'Update failed');await load()}catch(e){s.textContent=e.message}finally{b.disabled=false}});load()})();
+</script>
+
+
+<section id="salimCreateAdmin" style="margin:18px 0;padding:18px;border:1px solid rgba(45,190,165,.3);border-radius:18px;background:rgba(18,170,145,.07);font-family:Inter,system-ui,sans-serif">
+ <div style="font-weight:900;letter-spacing:1px;margin-bottom:10px">CREATE ADMIN · OWNER ONLY</div>
+ <div style="display:flex;gap:9px;flex-wrap:wrap">
+  <input id="salimNewAdminName" autocomplete="off" placeholder="New admin username" style="flex:1;min-width:150px;padding:11px;border-radius:10px;border:1px solid #8885;background:transparent;color:inherit">
+  <input id="salimNewAdminPass" type="password" autocomplete="new-password" placeholder="Password (8+ chars)" style="flex:1;min-width:150px;padding:11px;border-radius:10px;border:1px solid #8885;background:transparent;color:inherit">
+  <button id="salimCreateAdminBtn" type="button" style="border:0;border-radius:10px;padding:11px 16px;font-weight:800;color:white;background:#168b78">Create admin</button>
+ </div><div id="salimCreateAdminMsg" style="font-size:12px;margin-top:9px;opacity:.8"></div>
+</section>
+<script>
+(()=>{const b=document.getElementById('salimCreateAdminBtn');if(!b)return;b.addEventListener('click',async()=>{const username=document.getElementById('salimNewAdminName').value.trim(),password=document.getElementById('salimNewAdminPass').value,msg=document.getElementById('salimCreateAdminMsg');b.disabled=true;try{const r=await fetch('/api/admin/user/action',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'create_admin',username,password})});const d=await r.json();if(!r.ok||!d.ok)throw Error(d.error||'Could not create admin');msg.textContent='Admin '+d.username+' created.';document.getElementById('salimNewAdminName').value='';document.getElementById('salimNewAdminPass').value=''}catch(e){msg.textContent=e.message}finally{b.disabled=false}})})();
+</script>
+
 </body>
 </html>
