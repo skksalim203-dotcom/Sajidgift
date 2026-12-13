@@ -1,6 +1,6 @@
 {
   "admin": {
-    "password": "9b88500f17580a8ca00f58441b5f6312fb0fae6c91b3c1c5f29045bc9025cf2d",
+    "password": "542213f49befa572b87081262e71b2885b774cc35f1dee61a92bd574766907ba",
     "is_admin": true,
     "credits": 999999,
     "guilds": [],
@@ -9,7 +9,7 @@
   "salim": {
     "password": "fc1f09ab08ebdd072ea6da53a5691abcc18c9163b1be1f0921a5adb50e3f5077",
     "is_admin": false,
-    "credits": 14550,
+    "credits": 140,
     "guilds": [
       {
         "guild_id": "3107077297",
@@ -145,11 +145,11 @@
         "at": 1796524151.3976984
       },
       {
-        "guild_id": "4646676",
-        "clan_id": "4646676",
+        "guild_id": "16161616",
+        "clan_id": "16161616",
         "count": 4,
         "region": "BD",
-        "at": 1797092446.5181248
+        "at": 1797132976.4015183
       }
     ],
     "created": 1796307347.5326397
