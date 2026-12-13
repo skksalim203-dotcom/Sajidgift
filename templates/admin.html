@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SALIM — Admin Panel</title>
+<title>SDX — Admin Panel</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
@@ -283,9 +283,9 @@ button.adm-sm.danger{background:rgba(248,113,113,.1)!important;border-color:rgba
   *{transition-duration:.1s!important}
 }
 </style>
-<style id="salim-premium-theme">
+<style id="SDX-premium-theme">
 
-/* SALIM PREMIUM DESIGN SYSTEM */
+/* SDX PREMIUM DESIGN SYSTEM */
 :root{--bg:#08090d!important;--card:#12141b!important;--line:rgba(255,255,255,.09)!important;--line2:rgba(214,177,92,.25)!important;--gold:#d6b15c!important;--gold2:#f4d98b!important;--text:#f5f3ed!important;--dim:#a6a39a!important;--muted:#77766f!important;--green:#48d6a0!important;--red:#ff667d!important;--violet:#a78bfa!important}
 html{scroll-behavior:smooth} body{background-color:#08090d!important;color:#f5f3ed!important;font-family:Inter,system-ui,sans-serif!important}
 body:before{background:radial-gradient(ellipse at 12% 0%,rgba(214,177,92,.13),transparent 38%),radial-gradient(ellipse at 88% 18%,rgba(121,94,180,.10),transparent 34%)!important}
@@ -306,9 +306,9 @@ html,body{height:auto!important;min-height:100%!important;overflow-x:hidden!impo
 
 </style>
 
-<style id="salim-premium-refresh">
+<style id="SDX-premium-refresh">
 
-/* SALIM PREMIUM REFRESH — Admin */
+/* SDX PREMIUM REFRESH — Admin */
 :root{--bg:#090b10;--panel:#111722;--panel2:#151e2b;--line:rgba(192,211,239,.12);--gold:#e7c77b;--gold2:#f6e6b7;--ink:#f5f7fb;--muted:#9aa8bb;--green:#5bd6a0;--red:#ff737d}
 html{scroll-behavior:smooth}body{background:radial-gradient(ellipse at 8% -5%,rgba(231,199,123,.13),transparent 34%),radial-gradient(ellipse at 95% 12%,rgba(91,133,190,.12),transparent 30%),linear-gradient(145deg,#080a0f,#0d121b 55%,#090c12)!important;color:var(--ink)}
 #admin-content .shell{max-width:1500px}
@@ -374,7 +374,7 @@ input,select,textarea,button{font:inherit}
     <div class="topbar">
         <div class="tb-left">
             <div class="tb-ic"><img src="../assets/guild-emblem.png?v=2" alt=""></div>
-            <div><div class="tb-name">ADMIN PANEL</div><div class="tb-sub">SALIM • Master Control</div></div>
+            <div><div class="tb-name">ADMIN PANEL</div><div class="tb-sub">SDX • Master Control</div></div>
         </div>
         <button class="btn btn-danger" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Exit</button>
     </div>
@@ -422,7 +422,7 @@ input,select,textarea,button{font:inherit}
       </section>
     </div>
 
-    <div class="admin-intro"><div><div class="intro-kicker">SALIM · ADMINISTRATION</div><div class="intro-title">Welcome to your control room</div><div class="intro-copy">Manage users, roles, balances, live bots, and system availability from one place.</div></div><div class="admin-tools"><input id="admin-search" class="admin-search" type="search" placeholder="Search users, coupons, history…" aria-label="Search admin records"><button class="btn btn-gold" id="refresh-admin" type="button" onclick="manualRefreshAdmin()"><i class="fa-solid fa-rotate"></i> Refresh data</button></div></div>
+    <div class="admin-intro"><div><div class="intro-kicker">SDX · ADMINISTRATION</div><div class="intro-title">Welcome to your control room</div><div class="intro-copy">Manage users, roles, balances, live bots, and system availability from one place.</div></div><div class="admin-tools"><input id="admin-search" class="admin-search" type="search" placeholder="Search users, coupons, history…" aria-label="Search admin records"><button class="btn btn-gold" id="refresh-admin" type="button" onclick="manualRefreshAdmin()"><i class="fa-solid fa-rotate"></i> Refresh data</button></div></div>
 
     <nav class="admin-nav" aria-label="Admin sections"><a class="active" href="#overview"><i class="fa-solid fa-chart-pie"></i>Overview</a><a href="#squads"><i class="fa-solid fa-server"></i>Live Squads</a><a href="#logs"><i class="fa-solid fa-terminal"></i>Live Logs</a><a href="#tools"><i class="fa-solid fa-wand-magic-sparkles"></i>Quick tools</a><a href="#engine"><i class="fa-solid fa-sliders"></i>Engine</a><a href="#coupons"><i class="fa-solid fa-ticket"></i>Coupons</a><a href="#users"><i class="fa-solid fa-users"></i>Users</a><a href="#history"><i class="fa-solid fa-clock-rotate-left"></i>History</a></nav>
 
@@ -1148,39 +1148,5 @@ document.getElementById("pw-toggle").addEventListener("click",()=>{
     password.type=visible?"text":"password";button.setAttribute("aria-pressed",String(visible));button.setAttribute("aria-label",visible?"Hide password":"Show password");button.innerHTML=visible?'<i class="fa-solid fa-eye-slash"></i>':'<i class="fa-solid fa-eye"></i>';
 });
 </script>
-
-<style>
-.salim-brand-footer{margin:28px 0 12px;padding:16px 18px;border:1px solid rgba(132,111,255,.28);border-radius:18px;background:linear-gradient(135deg,rgba(124,92,255,.12),rgba(22,190,170,.08));color:inherit;font:600 12px/1.7 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
-.salim-brand-footer strong{letter-spacing:1.8px;color:#a99aff}.salim-brand-footer a{color:inherit;text-decoration:none;opacity:.92}.salim-brand-footer a:hover{opacity:1;text-decoration:underline}
-</style>
-<div class="salim-brand-footer"><span><strong>SALIM</strong> · Official Control Panel</span><span>TikTok: <a href="https://www.tiktok.com/@salimbaby00" target="_blank" rel="noopener">@salimbaby00</a></span><span>WhatsApp: <a href="https://wa.me/8801987408980" target="_blank" rel="noopener">01987408980</a></span></div>
-
-
-<section id="salimMasterCard" style="margin:18px 0;padding:18px;border:1px solid rgba(139,115,255,.35);border-radius:18px;background:linear-gradient(135deg,rgba(110,82,255,.15),rgba(0,190,170,.08));font-family:Inter,system-ui,sans-serif">
- <div style="display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap">
-  <div><div style="font-weight:900;letter-spacing:1.5px">SALIM MASTER CONTROL</div><div id="salimMasterStatus" style="font-size:12px;opacity:.75;margin-top:5px">Checking system lock…</div></div>
-  <button id="salimMasterToggle" type="button" style="border:0;border-radius:12px;padding:12px 18px;font-weight:900;color:white;background:linear-gradient(120deg,#6c4dff,#a34dff);cursor:pointer">Loading…</button>
- </div>
- <div style="font-size:11px;opacity:.65;margin-top:10px">MASTER OFF stops active workers and blocks new launches. Only the SALIM owner account can turn it ON again.</div>
-</section>
-<script>
-(()=>{const b=document.getElementById('salimMasterToggle'),s=document.getElementById('salimMasterStatus');if(!b||!s)return;let off=false;
-async function load(){try{const r=await fetch('/api/admin/master');const d=await r.json();if(!r.ok)throw Error(d.error||'Access denied');off=!!d.master_off;s.textContent=off?'MASTER OFF · launches locked':'MASTER ON · system available';b.textContent=off?'TURN MASTER ON':'TURN MASTER OFF';b.style.background=off?'linear-gradient(120deg,#159b75,#087e69)':'linear-gradient(120deg,#c43c58,#8c284b)'}catch(e){s.textContent=e.message;b.textContent='Unavailable'}}
-b.addEventListener('click',async()=>{b.disabled=true;try{const r=await fetch('/api/admin/master',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({master_off:!off})});const d=await r.json();if(!r.ok)throw Error(d.error||'Update failed');await load()}catch(e){s.textContent=e.message}finally{b.disabled=false}});load()})();
-</script>
-
-
-<section id="salimCreateAdmin" style="margin:18px 0;padding:18px;border:1px solid rgba(45,190,165,.3);border-radius:18px;background:rgba(18,170,145,.07);font-family:Inter,system-ui,sans-serif">
- <div style="font-weight:900;letter-spacing:1px;margin-bottom:10px">CREATE ADMIN · OWNER ONLY</div>
- <div style="display:flex;gap:9px;flex-wrap:wrap">
-  <input id="salimNewAdminName" autocomplete="off" placeholder="New admin username" style="flex:1;min-width:150px;padding:11px;border-radius:10px;border:1px solid #8885;background:transparent;color:inherit">
-  <input id="salimNewAdminPass" type="password" autocomplete="new-password" placeholder="Password (8+ chars)" style="flex:1;min-width:150px;padding:11px;border-radius:10px;border:1px solid #8885;background:transparent;color:inherit">
-  <button id="salimCreateAdminBtn" type="button" style="border:0;border-radius:10px;padding:11px 16px;font-weight:800;color:white;background:#168b78">Create admin</button>
- </div><div id="salimCreateAdminMsg" style="font-size:12px;margin-top:9px;opacity:.8"></div>
-</section>
-<script>
-(()=>{const b=document.getElementById('salimCreateAdminBtn');if(!b)return;b.addEventListener('click',async()=>{const username=document.getElementById('salimNewAdminName').value.trim(),password=document.getElementById('salimNewAdminPass').value,msg=document.getElementById('salimCreateAdminMsg');b.disabled=true;try{const r=await fetch('/api/admin/user/action',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'create_admin',username,password})});const d=await r.json();if(!r.ok||!d.ok)throw Error(d.error||'Could not create admin');msg.textContent='Admin '+d.username+' created.';document.getElementById('salimNewAdminName').value='';document.getElementById('salimNewAdminPass').value=''}catch(e){msg.textContent=e.message}finally{b.disabled=false}})})();
-</script>
-
 </body>
 </html>
